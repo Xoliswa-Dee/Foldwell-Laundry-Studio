@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <title>Foldwell hanger icon</title>
+
+    <path
+        d="M30 14
+           C30 9 34 7 37 10
+           C40 13 37 17 33 19
+           L33 23"
+        fill="none"
+        stroke="#263D35"
+        stroke-width="3"
+        stroke-linecap="round"
+    />
+
+    <path
+        d="M33 23
+           L7 43
+           Q5 45 9 46
+           H55
+           Q59 45 57 43
+           L33 23Z"
+        fill="none"
+        stroke="#263D35"
+        stroke-width="3"
+        stroke-linejoin="round"
+    />
+</svg>

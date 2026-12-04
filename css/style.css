@@ -1,0 +1,1372 @@
+
+/* ========================================
+    FOLDWELL LAUNDRY STUDIO
+    Main Stylesheet
+======================================== */
+
+/* 1. BRAND COLOURS AND GLOBAL VARIABLES */
+:root {
+    --forest: #263D35;
+    --sage: #879889;
+    --cream: #F4F0E7;
+    --sand: #D9C7AF;
+    --white: #FFFFFF;
+    --charcoal: #292B28;
+
+    --heading-font: "DM Serif Display", Georgia, serif;
+    --body-font: "DM Sans", Arial, sans-serif;
+
+    --section-spacing: 90px;
+}
+
+/* 2. RESET AND GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--charcoal);
+    background-color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+    color: var(--forest);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* 3. HEADER AND NAVIGATION */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: var(--cream);
+    gap: 30px;
+}
+
+/* Secondary horizontal logo */
+.logo-secondary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--forest);
+}
+
+.logo-symbol {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.logo-name {
+    font-family: var(--heading-font);
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+}
+
+.logo-subtitle {
+    font-family: var(--body-font);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+/* Navigation links */
+.site-header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.site-header nav a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--forest);
+    transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+    color: var(--sage);
+}
+
+/* 4. BUTTONS */
+.button {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--forest);
+    color: var(--white);
+    border: 1px solid var(--forest);
+    border-radius: 3px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: transparent;
+    color: var(--forest);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--forest);
+    font-weight: 600;
+    border-bottom: 1px solid var(--sage);
+    padding-bottom: 4px;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: 4px;
+}
+
+/* 5. HERO SECTION */
+.hero {
+    min-height: 580px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background-color: var(--cream);
+    padding: 70px 7%;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 560px;
+}
+
+.eyebrow {
+    color: var(--sage);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    margin-bottom: 24px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 1.1rem;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    min-height: 390px;
+    background-color: var(--sand);
+    border-radius: 3px;
+}
+
+/* 6. FEATURED SERVICES */
+.featured-services {
+    padding: var(--section-spacing) 7%;
+    text-align: center;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading p:last-child {
+    margin-top: 15px;
+}
+
+.service-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.service-card {
+    padding: 35px 25px;
+    background-color: var(--cream);
+    text-align: left;
+    border-bottom: 3px solid var(--sage);
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: var(--forest);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.service-card a:hover {
+    text-decoration: underline;
+}
+
+/* 7. HOW IT WORKS */
+.how-it-works {
+    padding: var(--section-spacing) 7%;
+    background-color: var(--forest);
+    text-align: center;
+}
+
+.how-it-works h2 {
+    color: var(--cream);
+    margin-bottom: 50px;
+}
+
+.how-it-works .eyebrow {
+    color: var(--sand);
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.step-card {
+    padding: 25px;
+    border-top: 1px solid var(--sage);
+}
+
+.step-number {
+    display: block;
+    color: var(--sand);
+    font-family: var(--heading-font);
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.step-card h3 {
+    color: var(--white);
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: var(--cream);
+}
+
+/* 8. WHY CHOOSE US */
+.why-choose-us {
+    padding: var(--section-spacing) 7%;
+    text-align: center;
+    background-color: var(--cream);
+}
+
+.why-choose-us h2 {
+    margin-bottom: 30px;
+}
+
+.why-choose-us ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.why-choose-us li {
+    padding: 14px 24px;
+    background-color: var(--white);
+    border-left: 3px solid var(--sage);
+}
+
+/* 9. CALL TO ACTION */
+.call-to-action {
+    padding: 85px 7%;
+    text-align: center;
+    background-color: var(--sand);
+}
+
+.call-to-action h2 {
+    margin-bottom: 20px;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+/* 10. FOOTER */
+.site-footer {
+    background-color: var(--forest);
+    color: var(--cream);
+    padding: 60px 7% 25px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+/* Primary logo */
+.logo-primary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: var(--cream);
+    width: fit-content;
+    gap: 5px;
+}
+
+.logo-primary .logo-symbol {
+    width: 58px;
+    height: 58px;
+    margin-bottom: 8px;
+}
+
+.logo-primary .logo-name {
+    font-size: 2rem;
+}
+
+.logo-primary .logo-subtitle {
+    color: var(--sand);
+}
+
+.footer-links h2,
+.footer-contact h2 {
+    color: var(--cream);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a:hover {
+    color: var(--sand);
+}
+
+.footer-contact address {
+    font-style: normal;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--sage);
+    padding-top: 25px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.footer-bottom p {
+    margin-bottom: 8px;
+}
+
+.fictional-notice {
+    color: var(--sand);
+}
+
+/* 11. RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .site-header {
+        padding: 20px 5%;
+        flex-wrap: wrap;
+    }
+
+    .site-header nav ul {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        gap: 30px;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    :root {
+        --section-spacing: 60px;
+    }
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .site-header nav {
+        width: 100%;
+    }
+
+    .site-header nav ul {
+        flex-wrap: wrap;
+        gap: 12px 22px;
+    }
+
+    .site-header nav a {
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+    }
+
+    .hero-image {
+        min-height: 250px;
+    }
+
+    .service-list,
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .why-choose-us ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .call-to-action {
+        padding: 60px 6%;
+    }
+}
+
+
+/* ========================================
+    SERVICES & PRICING PAGE
+======================================== */
+
+/* Page introduction */
+.page-intro {
+    padding: 85px 7%;
+    text-align: center;
+    background-color: var(--cream);
+}
+
+.page-intro h1 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+.page-intro > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* All services */
+.all-services {
+    padding: var(--section-spacing) 7%;
+}
+
+.all-services .section-heading,
+.pricing-section .section-heading,
+.estimator-section .section-heading,
+.faq-section .section-heading {
+    text-align: center;
+}
+
+
+/* Service prices */
+.service-price {
+    color: var(--forest);
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid var(--sand);
+}
+
+.service-price strong {
+    display: block;
+    font-size: 1.2rem;
+}
+
+
+/* Pricing table */
+.pricing-section {
+    padding: var(--section-spacing) 7%;
+    background-color: var(--cream);
+}
+
+.pricing-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--white);
+    text-align: left;
+}
+
+.pricing-table caption {
+    padding: 15px;
+    color: var(--charcoal);
+    text-align: left;
+    font-size: 0.85rem;
+}
+
+.pricing-table th,
+.pricing-table td {
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--sand);
+}
+
+.pricing-table thead {
+    background-color: var(--forest);
+    color: var(--white);
+}
+
+.pricing-table thead th {
+    font-weight: 600;
+}
+
+.pricing-table tbody th {
+    color: var(--forest);
+    font-weight: 600;
+}
+
+.pricing-note {
+    max-width: 850px;
+    margin: 20px auto 0;
+    color: #555B55;
+    font-size: 0.85rem;
+}
+
+
+/* Price estimator */
+.estimator-section {
+    padding: var(--section-spacing) 7%;
+}
+
+.estimator-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 35px;
+    background-color: var(--cream);
+    border-top: 4px solid var(--sage);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--forest);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--sage);
+    border-radius: 3px;
+    background-color: var(--white);
+    font: inherit;
+    color: var(--charcoal);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid var(--forest);
+    outline-offset: 2px;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 8px;
+    color: #555B55;
+    font-size: 0.8rem;
+}
+
+.estimator-result {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background-color: var(--forest);
+    color: var(--white);
+}
+
+.estimator-result h3 {
+    color: var(--cream);
+    font-family: var(--body-font);
+    font-size: 1rem;
+}
+
+.estimator-result output {
+    display: block;
+    margin: 10px 0;
+    color: var(--sand);
+    font-family: var(--heading-font);
+    font-size: 2.5rem;
+}
+
+.estimator-result p {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+}
+
+
+/* Frequently asked questions */
+.faq-section {
+    padding: var(--section-spacing) 7%;
+    background-color: var(--cream);
+}
+
+.faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin-bottom: 12px;
+    padding: 20px 24px;
+    background-color: var(--white);
+    border-left: 3px solid var(--sage);
+}
+
+.faq-item summary {
+    color: var(--forest);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-item p {
+    margin: 15px 0 0;
+    font-size: 0.95rem;
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+
+    .page-intro {
+        padding: 60px 6%;
+    }
+
+    .all-services,
+    .pricing-section,
+    .estimator-section,
+    .faq-section {
+        padding: 60px 6%;
+    }
+
+    .estimator-form {
+        padding: 25px 18px;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+        padding: 13px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* ========================================
+    ABOUT PAGE
+======================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    min-height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-content h2,
+.mission-card h2 {
+    margin-bottom: 20px;
+}
+
+.about-content p:not(.eyebrow) {
+    margin-bottom: 16px;
+    color: var(--charcoal);
+    line-height: 1.8;
+}
+
+/* Mission and vision */
+.mission-section {
+    background-color: var(--cream);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.mission-card {
+    padding: 40px;
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+.mission-card p:last-child {
+    line-height: 1.8;
+}
+
+/* Values */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.value-card {
+    padding: 28px 22px;
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+}
+
+.value-number {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: var(--sage);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.value-card h3 {
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    line-height: 1.7;
+}
+
+/* About process */
+.about-process {
+    background-color: var(--cream);
+}
+
+/* Responsive About page */
+@media (max-width: 900px) {
+    .about-grid {
+        gap: 35px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .about-grid,
+    .mission-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid {
+        gap: 30px;
+    }
+
+    .about-image img {
+        min-height: 250px;
+    }
+
+    .mission-card {
+        padding: 28px;
+    }
+}
+
+
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+/* Contact information */
+
+.contact-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-top: 40px;
+}
+
+.contact-info-card {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 35px;
+    background-color: var(--cream);
+    border-radius: 8px;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    color: var(--white);
+    background-color: var(--forest);
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.contact-info-item h3 {
+    margin-bottom: 8px;
+}
+
+.contact-info-item p {
+    margin-bottom: 4px;
+}
+
+.contact-note {
+    color: var(--sage);
+    font-size: 0.8rem;
+}
+
+/* Fictional location display */
+
+.location-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+    padding: 30px;
+    background-color: var(--sand);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.location-placeholder {
+    max-width: 300px;
+}
+
+.location-marker {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--forest);
+    font-size: 2.5rem;
+}
+
+.location-placeholder h3 {
+    margin-bottom: 12px;
+}
+
+.location-placeholder p {
+    margin-bottom: 5px;
+}
+
+.location-label {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 14px;
+    background-color: var(--ream);
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* Opening hours */
+
+.opening-hours-section {
+    background-color: var(--cream);
+}
+
+.hours-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.hours-intro p:not(.eyebrow) {
+    line-height: 1.8;
+}
+
+.hours-card {
+    padding: 35px;
+    background-color: var(--white);
+    border-radius: 8px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--sand);
+}
+
+.hours-row:last-of-type {
+    border-bottom: none;
+}
+
+.closed-label {
+    color: #8B3F35;
+    font-weight: 700;
+}
+
+.hours-note {
+    margin-top: 18px;
+    color: var(--sage);
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+/* Contact form */
+
+.contact-form-section {
+    background-color: var(--white);
+}
+
+.contact-form-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.form-intro p:not(.eyebrow) {
+    margin-top: 18px;
+    line-height: 1.8;
+}
+
+.contact-form {
+    padding: 35px;
+    background-color: var(--cream);
+    border-radius: 8px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 22px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    color: var(--charcoal);
+    background-color: var(--white);
+    border: 1px solid var(--sand);
+    border-radius: 5px;
+    font: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--sage);
+    outline-offset: 2px;
+}
+
+.error-message {
+    display: block;
+    min-height: 18px;
+    margin-top: 5px;
+    color: #A12D2D;
+    font-size: 0.85rem;
+}
+
+.form-feedback {
+    margin-top: 18px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* Contact FAQ */
+
+.contact-faq-section {
+    background-color: var(--cream);
+}
+
+.contact-faq-list {
+    max-width: 850px;
+    margin: 35px auto 0;
+}
+
+/* Responsive contact page */
+
+@media (max-width: 900px) {
+    .contact-details-grid,
+    .hours-grid,
+    .contact-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-grid {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .contact-info-card,
+    .hours-card,
+    .contact-form {
+        padding: 24px;
+    }
+
+    .location-card {
+        min-height: 280px;
+    }
+
+    .hours-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* Visually hidden content for accessibility */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* ========================================
+    CONTACT PAGE LAYOUT ADJUSTMENTS
+======================================== */
+
+/* Opening hours alignment */
+.opening-hours-section .container.hours-grid {
+    width: min(100% - 3rem, 1100px);
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+.hours-intro {
+    max-width: 480px;
+}
+
+.hours-card {
+    width: 100%;
+    max-width: 520px;
+    margin-left: auto;
+}
+
+
+/* Contact form layout */
+.contact-form-section .container.contact-form-grid {
+    width: min(100% - 3rem, 1100px);
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 3rem;
+}
+
+/* Arrange form fields in two columns */
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.25rem;
+}
+
+/* Reduce spacing inside each form group */
+.contact-form .form-group {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+/* Make the message field span both columns */
+.contact-form .form-group:last-of-type {
+    grid-column: 1 / -1;
+}
+
+/* Make the message area more compact */
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Keep the submit button close to the message field */
+.contact-form button[type="submit"] {
+    justify-self: start;
+    align-self: start;
+    margin-top: 0.25rem;
+}
+
+/* Feedback message spans the full form width */
+.contact-form .form-feedback {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+
+
+/* Responsive contact page adjustments */
+@media (max-width: 650px) {
+
+    .opening-hours-section .container.hours-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .hours-card {
+        margin-left: 0;
+    }
+
+    .contact-form-section .container.contact-form-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-form {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form .form-group:last-of-type {
+        grid-column: auto;
+    }
+}
+
+
+/* ========================================
+    CONTACT FORM - VISUAL REFINEMENTS
+======================================== */
+
+/* Form container */
+.contact-form {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 28px;
+    gap: 14px 20px;
+    align-content: start;
+}
+
+/* Individual input fields */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--sand);
+    border-radius: 5px;
+    background-color: var(--white);
+    font: inherit;
+    color: var(--charcoal);
+}
+
+/* Focus state for accessibility */
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--sage);
+    outline-offset: 2px;
+    border-color: var(--forest);
+}
+
+/* Compact message field */
+.contact-form textarea {
+    height: 100px;
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Forest-green submit button */
+
+/* ========================================
+   CONTACT FORM - FINAL STYLING
+======================================== */
+
+.contact-form {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 28px;
+    gap: 14px 20px;
+    align-content: start;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--sand);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--charcoal);
+    font: inherit;
+}
+
+.contact-form textarea {
+    height: 100px;
+    min-height: 100px;
+    resize: vertical;
+}
+
+.contact-form .form-group {
+    margin-bottom: 0;
+}
+
+.contact-form .form-group:last-of-type {
+    grid-column: 1 / -1;
+}
+
+/* Submit button */
+
+/* ========================================
+    CONTACT FORM - FINAL STYLING
+======================================== */
+
+.contact-form {
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+    padding: 28px;
+    gap: 14px 20px;
+    align-content: start;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--sand);
+    border-radius: 5px;
+    background-color: var(--white);
+    color: var(--charcoal);
+    font: inherit;
+}
+
+.contact-form textarea {
+    height: 100px;
+    min-height: 100px;
+    resize: vertical;
+}
+
+.contact-form .form-group {
+    margin-bottom: 0;
+}
+
+.contact-form .form-group:last-of-type {
+    grid-column: 1 / -1;
+}
+
+/* Submit button */
+.contact-form button[type="submit"] {
+    display: inline-block;
+    width: fit-content;
+    padding: 12px 26px;
+    margin: 0;
+    background-color: var(--forest);
+    color: var(--white);
+    border: 1px solid var(--forest);
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: var(--sage);
+    border-color: var(--sage);
+}
+
+.contact-form button[type="submit"]:focus-visible {
+    outline: 3px solid var(--sage);
+    outline-offset: 3px;
+}
+
+
+
