@@ -6,7 +6,7 @@ A fresher way to do laundry.
 
 Foldwell Laundry Studio is a responsive, four-page website developed as part of the CAPACITI Web Development individual project.
 
-The website represents a fictional, modern drop-off laundry service concept based in Protea Glen, Soweto, Gauteng, South Africa. It is designed to help customers explore laundry services, view illustrative pricing, learn about the business concept and make enquiries.
+The website represents a fictional, modern drop-off laundry service concept based in Zone 10, Sebokeng, Gauteng, South Africa. It is designed to help customers explore laundry services, view illustrative pricing, learn about the business concept and make enquiries.
 
 **Note:** Foldwell Laundry Studio is a fictional project. Business details, contact information, location and pricing are illustrative and do not represent a verified operating business.
 

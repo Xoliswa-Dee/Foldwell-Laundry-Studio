@@ -12,7 +12,7 @@
 
 The initial version of the Foldwell Laundry Studio website has been deployed using GitHub Pages.
 
-Foldwell Laundry Studio is a fictional drop-off laundry service concept based in Protea Glen, Soweto. The website was developed as part of the CAPACITI Web Development individual project.
+Foldwell Laundry Studio is a fictional drop-off laundry service concept based in Zone 10, Sebokeng. The website was developed as part of the CAPACITI Web Development individual project.
 
 ### 2. Included Features
 
