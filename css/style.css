@@ -208,6 +208,13 @@ a:focus-visible {
     border-radius: 3px;
 }
 
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+}
+
 /* 6. FEATURED SERVICES */
 .featured-services {
     padding: var(--section-spacing) 7%;
