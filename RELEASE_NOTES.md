@@ -1,6 +1,6 @@
 # Foldwell Laundry Studio – Release Notes
 
-## Version 1.0.0 – Initial Deployment
+## Version 1.0.0 – Initial Release
 
 **Release date:** 4 December 2026  
 **Project:** Foldwell Laundry Studio  
@@ -25,6 +25,10 @@ Foldwell Laundry Studio is a fictional drop-off laundry service concept based in
 - JavaScript form validation.
 - Shared navigation and website styling.
 - Supporting project documentation.
+- Public holiday information retrieved dynamically using the Nager.Date API.
+- Public holiday operating information displayed according to the fictional business policy.
+- Updated website content and supporting documentation.
+
 
 ### 3. Technologies
 
@@ -34,6 +38,7 @@ Foldwell Laundry Studio is a fictional drop-off laundry service concept based in
 - Git
 - GitHub
 - GitHub Pages
+- Nager.Date API
 
 ### 4. Deployment Information
 
@@ -49,13 +54,14 @@ Foldwell Laundry Studio is a fictional drop-off laundry service concept based in
 
 - The contact form currently performs client-side validation and does not send enquiries to a backend service.
 - The price estimator provides illustrative estimates rather than confirmed business quotations.
-- The live public API feature is still to be completed and integrated.
+- Public holiday information depends on the availability of the external Nager.Date API.
 
 ### 6. Future Improvements
 
-- Complete and test the public API integration.
-- Conduct cross-device and cross-browser testing.
-- Perform Lighthouse accessibility and performance audits.
+- Complete additional cross-device and cross-browser testing.
+- Conduct Lighthouse accessibility and performance audits.
+- Expand automated JavaScript testing.
+- Consider connecting the contact form to a backend service.
 - Refine the website based on testing results.
 
 ### 7. Release Evidence
@@ -65,3 +71,9 @@ The successful deployment can be verified through the GitHub Actions deployment 
 https://github.com/Xoliswa-Dee/Foldwell-Laundry-Studio/actions/runs/47342911538
 
 **Release status:** Initial deployment completed successfully.
+
+### 8. Final Project Update
+
+**Last updated:** 10 December 2026
+
+The public holiday API integration has been completed and tested on the Home and Services pages. The website's supporting documentation has also been expanded to include a content plan, content update guide and testing records.
